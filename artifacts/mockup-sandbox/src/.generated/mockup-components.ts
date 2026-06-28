@@ -3,5 +3,10 @@ type ModuleMap = Record<string, () => Promise<Record<string, unknown>>>;
 export const modules: ModuleMap = {
   "./components/mockups/duolingo-app/GamificationScreen.tsx": () => import("../components/mockups/duolingo-app/GamificationScreen.tsx"),
   "./components/mockups/duolingo-app/HomeScreen.tsx": () => import("../components/mockups/duolingo-app/HomeScreen.tsx"),
-  "./components/mockups/duolingo-app/QuizScreen.tsx": () => import("../components/mockups/duolingo-app/QuizScreen.tsx")
+  "./components/mockups/duolingo-app/QuizScreen.tsx": () => import("../components/mockups/duolingo-app/QuizScreen.tsx"),
+  "./components/mockups/geniuss-auth/LoginScreen.tsx": () => import("../components/mockups/geniuss-auth/LoginScreen.tsx"),
+  "./components/mockups/geniuss-auth/OtpScreen.tsx": () => import("../components/mockups/geniuss-auth/OtpScreen.tsx"),
+  "./components/mockups/geniuss-auth/RegisterScreen.tsx": () => import("../components/mockups/geniuss-auth/RegisterScreen.tsx"),
+  "./components/mockups/geniuss-auth/ResetScreen.tsx": () => import("../components/mockups/geniuss-auth/ResetScreen.tsx"),
+  "./components/mockups/geniuss-auth/SplashScreen.tsx": () => import("../components/mockups/geniuss-auth/SplashScreen.tsx")
 };
